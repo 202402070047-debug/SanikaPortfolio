@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sanika Ghundare — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+  --bg:#F5F5F5;
+  --text:#1E1E1E;      /* Dark font color */
+  --muted:#505050;     /* Dark muted gray */
+  
+  --accent:#4A5268;
+  --accent-2:#6B7692;
+
+  --card:#FFFFFF;
+  --radius:14px;
+  --border:#D9D9D9;
+}
+
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,system-ui;background:var(--bg);color:var(--text);line-height:1.6;}
+
+  nav{position:fixed;top:0;left:0;right:0;height:70px;display:flex;align-items:center;justify-content:space-between;padding:12px 6%;background:#ffffffee;backdrop-filter:blur(12px);border-bottom:2px solid var(--border);z-index:1000;}
+
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;color:white;font-size:20px;}
+  nav .links a{text-decoration:none;font-weight:600;color:var(--text);margin-left:16px;}
+  nav .links a:hover{color:var(--accent-2)}
+
+  .container{max-width:1100px;margin:130px auto 80px;padding:0 24px;}
+
+  .hero{display:grid;grid-template-columns:1fr 350px;gap:28px;align-items:center;}
+  .intro h1{font-size:42px;font-weight:700;line-height:1.2;color:var(--accent);}
+  .intro p{color:var(--muted);margin-top:10px}
+
+  .cta{margin-top:16px;display:flex;gap:12px}
+  .btn{padding:12px 18px;border-radius:10px;font-weight:600;border:none;cursor:pointer;}
+  .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;}
+  .btn-ghost{background:white;border:2px solid var(--accent);color:var(--accent);}
+
+  .avatar{width:100%;padding:20px;background:white;border-radius:20px;border:2px solid var(--border);display:flex;flex-direction:column;align-items:center;}
+  .avatar .initials{width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-size:40px;font-weight:700;}
+  .avatar small{color:var(--muted);margin-top:10px}
+
+  section.card{background:var(--card);border-radius:var(--radius);padding:24px;margin-top:32px;border:2px solid var(--border);}
+  h2.section-title{font-size:26px;color:var(--accent);margin-bottom:14px;}
+
+  .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+  .project{background:white;padding:18px;border-radius:14px;border:2px solid var(--border);}
+  .project h3{margin-bottom:8px;color:var(--text)}
+  .tag{background:#E2E6EF;padding:6px 10px;border-radius:999px;font-size:12px;color:var(--accent-2);}  
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+
+  .skills{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+  .skill{background:#ECEFF5;border:2px solid #D5DCEE;padding:10px 12px;border-radius:10px;color:var(--accent-2);font-weight:600;}
+
+  .exp-item{display:flex;gap:14px;padding:12px 0;border-top:2px dashed var(--border);} 
+  .exp-item:first-of-type{border-top:none}
+  .role{font-weight:700}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 350px;gap:20px;}
+  .contact-card{background:white;padding:18px;border-radius:14px;border:2px solid var(--border);}
+  input,textarea{width:100%;padding:10px;border:2px solid #D1D7E0;border-radius:10px;margin-top:6px;}
+  textarea{min-height:120px}
+
+  footer{margin-top:40px;text-align:center;color:var(--muted);font-size:14px;}
+
+  @media (max-width:880px){
+    .hero{grid-template-columns:1fr}
+    .projects{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+    nav .links{display:none}
+  }
+</style>
+
+</head>
+
+<body>
+  <nav>
+    <div class="brand">
+      <div class="logo">SG</div>
+      <div>
+        <div style="font-weight:700">Sanika Ghundare</div>
+        <div style="font-size:12px;color:var(--muted)">B.Tech E&TC</div>
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="intro">
+        <h1>Hi — I'm <span style="color:var(--accent)">Sanika</span></h1>
+        <p class="lead">Third-year B.Tech student in Electronics & Telecommunication Engineering at MIT Academy of Engineering</p>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="#projects">See projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+
+      <aside class="avatar" aria-hidden="true">
+        <div class="initials">SG</div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+      <h2 class="section-title">About Me</h2>
+      <p>I am currently studying Electronics and Telecommunication Engineering. I have a good understanding of electronics, programming,and communication concepts. I am interested in learning new skills and gaining practical experience. My goal is to improve mytechnical abilities and contribute effectively in future projects or internships.</p>
+      <p>Education: MIT Academy of Engineering (2024–2027) — B.Tech in Electronics & Telecommunication Engineering. Prior diploma in Computer from Marathwada Mitr Mandal's Polytechnic (MSBTE)</p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="card">
+      <h2 class="section-title">Experience & Internships</h2>
+
+      <div class="exp-item">
+        <div style="min-width:110px"><strong>Jun-Aug 2025</strong>Pune</small></div>
+        <div>
+          <div class="role">Trainee Engineer — Electronics Systems Group (ESG)</div>
+          <small>Worked under SkillFied Mentor. Project: <em>Completed internship in Data Analytics using Python, where I worked on data cleaning, EDA, visualization, and analytics projects using Python libraries like Pandas, NumPy, Matplotlib, and Seaborn.</em>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card">
+      <h2 class="section-title">Selected Projects</h2>
+
+      <div class="projects">
+        <article class="project">
+          <h3>Smart Environment Monitoring System</h3>
+          <p>This project uses ESP32 and sensors like DHT11, MQ135, and PM2.5 to measure temperature, humidity, air quality, and dust particles.The collected data is sent to the ThingSpeak cloud, where graphs are created automatically.</p>
+          <div class="tags"><span class="tag">Raspberry Pi</span><span class="tag">Python</span><span class="tag">Ultrasonic Sensors</span></div>
+        </article>
+
+        <article class="project">
+          <h3>AI-IoT Enabled Smart Cane for Real-Time Navigation and Safety Alert</h3>
+          <p>A smart assistive cane that uses AI, sensors, and IoT to detect obstacles, identify objects, and give vibration/buzzer alerts. It also sends GPS-based safety notifications to guardians, helping visually impaired users navigate safely and independently.</p>
+          <div class="tags"><span class="tag">EOG</span><span class="tag">Arduino</span><span class="tag">Signal Processing</span></div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="card">
+      <h2 class="section-title">Skills & Tools</h2>
+      <div class="skills" style="margin-top:12px">
+        <div class="skill"> C / C++</div>
+        <div class="skill">STM32 (STM32 IDE)</div>
+        <div class="skill">ESP32 / Wi‑Fi</div>
+        <div class="skill">Python</div>
+        <div class="skill">MATLAB / Simulink</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+      <h2 class="section-title">Contact</h2>
+
+      <div class="contact-grid" style="margin-top:12px">
+        <div class="contact-card">
+          <p>If you'd like to collaborate or have internship opportunities, feel free to contact me.</p>
+          <p style="margin:12px 0"><strong>Email</strong><br><a href="mailto:202402070047@mitaoe.ac.in" style="color:var(--accent)">202402070047@mitaoe.ac.in</a><br><a href="mailto:sanikaghundare@gmail.com" style="color:var(--accent)">sanikaghundare@gmail.com</a></p>
+          <p style="margin:12px 0"><strong>Phone</strong><br><span style="color:var(--muted)">+91‑9890243515</span></p>
+          <p style="margin:12px 0"><strong>Location</strong><br><span style="color:var(--muted)">Pune, Maharashtra, India</span></p>
+        </div>
+
+    </section>
+
+    <footer>
+      © <span id="year"></span> Sanika Ghundare- Built with HTML & CSS • Portfolio
+    </footer>
+
+  </main>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // smooth scroll for nav
+    document.querySelectorAll('nav a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
